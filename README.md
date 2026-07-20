@@ -5,7 +5,7 @@ This is an interactive mobile application built to help primary and junior high 
 
 I built this software to explore rapid mobile development architectures, cross-platform UI state management, and localized data serialization mechanisms.
 
-[Software Demo Video](MY_YOUTUBE_OR_LOOM_LINK_HERE)
+[Software Demo Video](https://www.loom.com/share/507e9bf7042f4b7ba550ffe5e0dbdd47)
 
 ## Development Environment
 * **Framework:** React Native (Expo SDK)
